@@ -111,6 +111,10 @@
             {
               "name": "Accept",
               "value": "text/markdown, text/plain;q=0.9, */*;q=0.1"
+            },
+            {
+              "name": "X-Format",
+              "value": "markdown"
             }
           ]
         },
@@ -197,6 +201,10 @@
             {
               "name": "Accept",
               "value": "text/markdown, text/plain;q=0.9, */*;q=0.1"
+            },
+            {
+              "name": "X-Format",
+              "value": "markdown"
             }
           ]
         },
